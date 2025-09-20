@@ -1,0 +1,49 @@
+--- Запрещённые модификации сервера MoonTime ---
+
+ReplayMod
+-
+Torohealth, ToroHealth Damage Indicators, Damage Indicator Hwyla​
+-
+Модификация/ресурспак x-ray
+-
+WorldEdit​
+-
+Любые мини-карты (исключение миникарты в - LabyMod, LunarClient)​
+-
+Neat​
+-
+ChestStealer, ItemScroller, MouseTweaks, InvMove, Mouse Wheelie​
+-
+NoHurtCam, HurtAnimationRemover​
+-
+Baritone/Fabaritone​
+-
+AutoFish​
+-
+FreeCam​
+-​
+MobHealthBar, HealthBarPlus​
+-​
+BetterPvP​
+-​
+ChunkAnimator​
+-​
+InventoryProfilesNext, InventoryTotem​
+-​
+Badlion Client​
+-​
+Schematica, Litematica​
+-​
+TopkaAutoBuy, XorekAutoBuy, TopkaAutoSell, XorekAutoMyst, TopkaCasino, AutoSell​
+-​
+DiamondGen и его аналоги​
+-​
+True Sight​
+-​
+Elytra Swap​
+-​
+Feather Launcher​
+-​
+AutoAttack​
+-​
+Любые кликеры так же запрещены​
